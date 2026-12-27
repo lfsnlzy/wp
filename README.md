@@ -10,13 +10,6 @@
 
 `PASSWORD` 缺失时所有请求返回 404。密码建议使用可打印 ASCII，不要包含 `/ \ : ? # & %`，不要设为 `dav`（否则会和 WebDAV 路径冲突）。建议 12 位以上。
 
-## 部署
-
-- Workers：新建 Worker，删除默认代码，粘贴 `worker.js` 全部内容，保存并部署；在设置里绑定 `BUCKET`，添加 `PASSWORD`（和可选的 `PUBLIC`）。
-- Pages：把 `_worker.js` 放到 Pages 项目根目录上传部署；同样在 Pages 设置里配置绑定和变量。
-
-不需要 KV、D1、Durable Object，也没有构建步骤。
-
 ## 访问地址
 
 | 地址 | 说明 |
